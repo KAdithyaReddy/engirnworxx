@@ -54,21 +54,31 @@ const Contact = () => {
                 </div>
 
                 {/* Phone */}
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-[#2979FF]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <Phone className="w-6 h-6 text-[#2979FF]" />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-lg text-[#0A142F] mb-1">Phone</h3>
-                    <a
-                      href="tel:+1234567890"
-                      className="text-gray-700 hover:text-[#2979FF] transition-colors"
-                    >
-                      +1 (234) 567-890
-                    </a>
-                  </div>
-                </div>
-              </div>
+<div className="flex items-start gap-4">
+  <div className="w-12 h-12 bg-[#2979FF]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+    <Phone className="w-6 h-6 text-[#2979FF]" />
+  </div>
+
+  <div>
+    <h3 className="font-bold text-lg text-[#0A142F] mb-2">Phone</h3>
+
+    <div className="flex flex-col gap-2">
+      <a
+        href="tel:+19516353235"
+        className="text-gray-700 hover:text-[#2979FF] transition-colors"
+      >
+        +1 (951) 635-3235 <span className="font-medium text-gray-500">(USA)</span>
+      </a>
+
+      <a
+        href="tel:+919606003106"
+        className="text-gray-700 hover:text-[#2979FF] transition-colors"
+      >
+        +91 9606003106 <span className="font-medium text-gray-500">(IND)</span>
+      </a>
+    </div>
+  </div>
+</div>
 
               <div className="bg-gray-50 rounded-2xl p-6">
                 <h3 className="font-bold text-lg text-[#0A142F] mb-4">Career Opportunities</h3>
