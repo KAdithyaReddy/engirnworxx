@@ -20,7 +20,7 @@ const Footer = () => {
 </div>
 
             <p className="text-gray-400 mb-4">
-              Precision. Innovation. Performance.
+              Engineering Innovation works
             </p>
            <a
   href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@engineerinworx.com"
