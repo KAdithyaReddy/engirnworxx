@@ -33,12 +33,17 @@ const Footer = () => {
   <span>contact@engineerinworx.com</span>
 </a>
 
-            <div className="flex items-center gap-2 text-gray-400">
-              <MapPin className="w-4 h-4" />
-              <span>United States </span>
-            </div>
-          </div>
+            <div className="flex flex-col gap-2 text-gray-400">
+  <div className="flex items-center gap-2">
+    <MapPin className="w-4 h-4" />
+    <span>United States</span>
+  </div>
 
+  <div className="flex items-center gap-2">
+    <MapPin className="w-4 h-4" />
+    <span>India</span>
+  </div>
+</div>
           <div>
             <h4 className="text-lg font-bold mb-4">Company</h4>
             <ul className="space-y-2">
